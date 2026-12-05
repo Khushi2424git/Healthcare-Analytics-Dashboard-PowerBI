@@ -5,6 +5,7 @@
 This project is an interactive **Healthcare Analytics Dashboard built using Microsoft Power BI** to analyze patient admissions, hospital billing, medical conditions, and healthcare performance.
 
 The dashboard provides a clear overview of key healthcare metrics and helps explore patient trends, admission patterns, and insurance provider performance through interactive visualizations.
+
 <img width="1444" height="812" alt="HEALTHCARE_DASHBOARD" src="https://github.com/user-attachments/assets/42a0b0c2-727a-45df-b238-738385d16fb2" />
 
 
